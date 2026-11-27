@@ -1,11 +1,71 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="LDPL. — Design d'espace, conception et aménagement intérieur et paysager."><title>Contact | LDPL.</title><link rel="stylesheet" href="assets/css/style.css"></head><body><header class="site-header">
-<a class="logo" href="index.html">LDPL.</a>
-<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-<nav class="nav" aria-label="Navigation principale">
-<a class="" href="index.html">Accueil</a>
-<a class="" href="prestations.html">Prestations</a>
-<a class="" href="projets.html">Projets</a>
-<a class="" href="apropos.html">À propos</a>
-<a class="active" href="contact.html">Contact</a>
-</nav></header>
-<main class="contact-page"><section class="contact-form-wrap"><p class="eyebrow">CONTACT</p><div class="short-rule"></div><h1>Une question,<br>une idée ou<br>un <em>projet ?</em></h1><p>N’hésitez pas à me contacter via le formulaire ci-dessous, je serai ravie d’échanger avec vous.</p><form class="contact-form" action="mailto:" method="post" enctype="text/plain"><input name="nom" placeholder="NOM *" required><input name="prenom" placeholder="PRÉNOM *" required><input type="email" name="email" placeholder="E-MAIL *" required><input name="sujet" placeholder="SUJET"><textarea name="message" placeholder="VOTRE MESSAGE *" required></textarea><button class="submit" type="submit">ENVOYER　 →</button></form></section><div class="contact-page-image"><img src="assets/images/contact-vase.jpg" alt="Table en pierre et vase décoratif dans un intérieur lumineux"></div></main><footer>LDPL. — DESIGN D’ESPACE</footer><script src="assets/js/main.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — LDPL.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="logo">LDPL.</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="prestations.html">Prestations</a>
+    <a href="projets.html">Projets</a>
+    <a href="apropos.html">À propos</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="eyebrow">LDPL. — CONTACT</p>
+    <h1>Parlons<br><em>de votre projet.</em></h1>
+    <p>Une envie, une idée ou un espace à transformer ? Je serais ravie d'en discuter avec vous.</p>
+  </section>
+
+  <section class="services">
+    <p class="eyebrow">01 — PRENDRE CONTACT</p>
+    <h2>Écrivons<br>la suite ensemble.</h2>
+
+    <form action="mailto:contact@ldpl.fr" method="post" enctype="text/plain">
+
+      <label for="name">Votre nom</label>
+      <input type="text" id="name" name="Nom" placeholder="Nom et prénom" required>
+
+      <label for="email">Votre adresse e-mail</label>
+      <input type="email" id="email" name="Email" placeholder="Adresse e-mail" required>
+
+      <label for="subject">Sujet du projet</label>
+      <input type="text" id="subject" name="Sujet" placeholder="Objet de votre demande">
+
+      <label for="message">Votre message</label>
+      <textarea id="message" name="Message" rows="6" placeholder="Parlez-moi de votre projet..." required></textarea>
+
+      <button type="submit">ENVOYER LE MESSAGE ↗</button>
+
+    </form>
+  </section>
+
+  <section class="contact">
+    <p class="eyebrow">LDPL. — DESIGN D'ESPACE</p>
+    <h2>Chaque espace<br>a une histoire.</h2>
+  </section>
+
+</main>
+
+<footer>
+  <p>LDPL. — DESIGN D’ESPACE</p>
+  <p>Conception · Agencement · Aménagement</p>
+</footer>
+
+</body>
+</html>
